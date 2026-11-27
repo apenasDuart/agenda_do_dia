@@ -33,3 +33,10 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# local database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
