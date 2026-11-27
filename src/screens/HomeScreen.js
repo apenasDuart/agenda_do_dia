@@ -307,10 +307,6 @@ export default function HomeScreen({ route, navigation }) {
               <Text style={styles.statValue}>{user?.turma}</Text>
             </View>
             <View style={styles.statCard}>
-              <Text style={styles.statLabel}>Horários</Text>
-              <Text style={styles.statValue}>{schedule.length} faixas</Text>
-            </View>
-            <View style={styles.statCard}>
               <Text style={styles.statLabel}>Próximo Evento</Text>
               <Text style={styles.statValue} numberOfLines={1}>
                 {nextEvent ? nextEvent.title : 'Nenhum'}
