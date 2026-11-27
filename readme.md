@@ -1,48 +1,84 @@
-# Agenda Virtual
-<div style="text-align: center;">
-  <img src="./assets/logo.png" alt="Texto alternativo" />
+# Agenda do Dia
+
+<div align="center">
+  <img src="./assets/logo.png" alt="Logo Agenda do Dia" />
 </div>
 
-<p>Este é um projeto de extensão da faculdade em React Native, o intuito dele é ser uma agenda virtual para os alunos verem os próximos eventos e também poderem verificar os horários de aula.</p>
+Aplicativo mobile em **React Native + Expo** para organização escolar, permitindo que alunos, professores e diretores consultem e gerenciem grades horárias, próximos eventos e perfil de usuário com persistência local em **SQLite**.
 
+---
 
-<h3 align= "center">📱Projeto agenda virtual  🚨  Em Desenvolvimento...📱 </h3>
+## Tecnologias
 
-### Pré-requisitos
-Para da início ao projeto, você ira precisar ter algumas ferramentas na sua máquina:
-[Node.js](https://nodejs.org/pt), [Git](https://git-scm.com/).
-Sobre IDEs eu sugiro usar o [VSCode](https://code.visualstudio.com/), como também o [Android Studio](https://developer.android.com/studio?hl=pt-br) é uma ótima opção.
+- **Expo SDK 58** (`expo ~58.1.0`)
+- **React 19.3** & **React Native 0.88**
+- **React Navigation v7** (`@react-navigation/native` + `@react-navigation/stack`)
+- **Expo SQLite** (`expo-sqlite`)
+- **Expo Image Picker** (`expo-image-picker`)
 
-### Configurando o ambiente de desenvolvimento.
+---
 
-```bash
-# Instale o expo-cli
-$ npm install -g expo-cli
+## Estrutura do Projeto
 
-#Fora do terminal crie uma pasta chamada ProjetosReact na área de trabalho e inicie o Bash, após isso pegue o link do diretório do GitHub. Volte para o terminal e siga as instruções.
-
-#Clone o repositório
-$ git clone <https://github.com/apenasDuart/projfacul.git> # No meu exemplo
-
-#Acesse a pasta do projeto no terminal
-$ cd projfacul
-
-#Instale as dependências
-$ npm install
-
-#Inicie o expo
-$ npx expo start
-
-#Vale resaltar o que o uso de terminal pode ser qualquer um e você pode até alterar entre o do Git e o Terminal padrão, faça tudo de acordo com suas preferências.
+```text
+agenda_do_dia/
+├── assets/                     # Imagens, ícones, splash e logo
+├── src/
+│   ├── components/             # Componentes reutilizáveis de UI e modais
+│   │   ├── AnimatedLogo.js
+│   │   ├── ErrorModal.js
+│   │   ├── EventFormModal.js
+│   │   ├── EventsList.js
+│   │   ├── ProfileModal.js
+│   │   ├── ScheduleFormModal.js
+│   │   ├── ScheduleTable.js
+│   │   └── SelectionModal.js
+│   ├── constants/              # Paleta de cores, espaçamentos e opções fixas
+│   │   ├── options.js
+│   │   └── theme.js
+│   ├── database/               # Camada de persistência SQLite
+│   │   ├── connection.js
+│   │   ├── eventRepository.js
+│   │   ├── index.js
+│   │   ├── scheduleRepository.js
+│   │   ├── schema.js
+│   │   ├── seed.js
+│   │   └── userRepository.js
+│   ├── navigation/             # Configuração das rotas
+│   │   └── AppNavigator.js
+│   ├── screens/                # Telas principais da aplicação
+│   │   ├── HomeScreen.js
+│   │   ├── LoginScreen.js
+│   │   └── RegisterScreen.js
+│   └── utils/                  # Utilitários e validações
+│       └── validators.js
+├── App.js                      # Entrypoint e inicialização do banco de dados
+├── app.json                    # Configurações e plugins do Expo
+├── babel.config.js
+└── package.json
 ```
 
-### 💻 Tecnologias
+---
 
-As ferramentas que estão sendo utilizadas no desenvolvimento do projeto são:
-- [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Introduction)
-- [React Native](https://reactnative.dev/)
-- [Node.js](https://nodejs.org/pt)
-- [SQlite](https://www.sqlite.org/index.html)
+## Como Executar
 
+### Pré-requisitos
+- [Node.js](https://nodejs.org/)
+- [Git](https://git-scm.com/)
+- Aplicativo **Expo Go** no dispositivo físico ou emulador Android/iOS
 
-Made with by 🎇 Gabriel Matt [Linkedin](https://www.linkedin.com/in/gabrielcortesduarte/) e João Washington [Linkedin](https://www.linkedin.com/in/jo%C3%A3o-washington-mendes-57a6a3297/).
+### Instalação e Execução
+
+```bash
+# Instalar dependências
+npm install
+
+# Iniciar o servidor Expo
+npx expo start
+```
+
+---
+
+## Autores
+
+Gabriel Matt ([LinkedIn](https://www.linkedin.com/in/gabrielcortesduarte/)) e João Washington ([LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-washington-mendes-57a6a3297/)).

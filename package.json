@@ -1,6 +1,6 @@
 {
-  "name": "projfacul",
-  "version": "1.0.0",
+  "name": "agenda_do_dia",
+  "version": "2.0.0",
   "main": "expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
@@ -9,29 +9,24 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@expo/metro-runtime": "~6.1.2",
-    "@react-native-community/cli": "^14.0.1",
-    "@react-native-picker/picker": "2.11.1",
-    "@react-navigation/native": "^6.1.18",
-    "@react-navigation/stack": "^6.4.1",
-    "expo": "^54.0.33",
-    "expo-image-picker": "~17.0.10",
-    "expo-sqlite": "~16.0.10",
-    "expo-status-bar": "~3.0.9",
-    "fast-xml-parser": "^5.3.4",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "react-native": "0.81.5",
-    "react-native-safe-area-context": "~5.6.0",
-    "react-native-screens": "~4.16.0",
-    "react-native-sqlite-storage": "^6.0.1",
-    "react-native-web": "^0.21.0"
+    "@expo/metro-runtime": "~58.0.17",
+    "@react-navigation/native": "^7.5.2",
+    "@react-navigation/stack": "^7.12.2",
+    "expo": "^58.1.0",
+    "expo-image-picker": "~58.0.10",
+    "expo-splash-screen": "~58.0.15",
+    "expo-sqlite": "~58.0.18",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1",
+    "react-native-web": "~0.21.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.0"
+    "@babel/core": "^7.29.7"
   },
-  "private": true,
-  "overrides": {
-    "fast-xml-parser": "^5.3.4"
-  }
+  "private": true
 }
